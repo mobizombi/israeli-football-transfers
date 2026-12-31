@@ -1,0 +1,87 @@
+:root {
+  --bg: #f4f6f3;
+  --ink: #142018;
+  --muted: #4d5c52;
+  --card: #ffffff;
+  --line: #d7e0d8;
+  --green: #0d6b3c;
+  --green-dark: #084c2a;
+  --chip: #e7f3eb;
+}
+* { box-sizing: border-box; }
+html { direction: rtl; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Arial Hebrew", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+a { color: var(--green-dark); }
+header.site {
+  background: var(--green-dark);
+  color: #fff;
+  padding: 18px 20px 14px;
+}
+header.site a { color: #fff; text-decoration: none; }
+.brand { font-size: 1.45rem; font-weight: 700; margin: 0; }
+.tag { margin: 4px 0 10px; color: #d5eadc; font-size: 0.95rem; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+nav a { font-size: 0.95rem; border-bottom: 1px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: #fff; }
+main { max-width: 980px; margin: 0 auto; padding: 22px 16px 48px; }
+h1 { font-size: 1.7rem; margin: 0 0 8px; }
+h2 { font-size: 1.2rem; margin: 26px 0 10px; }
+.lead { color: var(--muted); margin-top: 0; }
+.note {
+  background: var(--chip);
+  border: 1px solid #c5e0cf;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.grid a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 600;
+}
+.grid a:hover { border-color: var(--green); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 10px 0;
+}
+.empty { color: var(--muted); }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { border-bottom: 1px solid var(--line); text-align: right; padding: 8px 10px; vertical-align: top; }
+th { background: #eef4ef; }
+footer.site {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 16px;
+  text-align: center;
+}
+@media (max-width: 520px) {
+  h1 { font-size: 1.4rem; }
+  table, thead, tbody, th, td, tr { display: block; }
+  thead { display: none; }
+  td { border: 0; padding: 4px 0; }
+  tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  td[data-label]::before { content: attr(data-label) ": "; color: var(--muted, #5b6b63); font-size: .85em; }
+  td.player { font-weight: 700; font-size: 1.05rem; }
+  td.player::before { content: none; }
+}

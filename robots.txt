@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mobizombi.github.io/israeli-football-transfers/sitemap.xml
