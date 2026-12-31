@@ -85,3 +85,26 @@ footer.site {
   td.player { font-weight: 700; font-size: 1.05rem; }
   td.player::before { content: none; }
 }
+
+/* Guide pages: youth departments and training camps abroad */
+.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 6px; font-size: 0.95rem; }
+h3 { font-size: 1.05rem; margin: 18px 0 8px; }
+.tablewrap { overflow-x: auto; }
+table.guide td, table.guide th { min-width: 110px; }
+ul.sources { padding-inline-start: 20px; font-size: 0.95rem; }
+ul.sources li { margin: 4px 0; overflow-wrap: anywhere; }
+details.qa {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 8px 0;
+}
+details.qa summary { cursor: pointer; font-weight: 600; }
+details.qa p { margin: 8px 0 2px; }
+@media (max-width: 520px) {
+  table.guide, table.guide thead, table.guide tbody, table.guide tr { display: revert; }
+  table.guide th, table.guide td { display: table-cell; border-bottom: 1px solid var(--line); padding: 8px; }
+  table.guide thead { display: table-header-group; }
+  table.guide td[data-label]::before { content: none; }
+}
